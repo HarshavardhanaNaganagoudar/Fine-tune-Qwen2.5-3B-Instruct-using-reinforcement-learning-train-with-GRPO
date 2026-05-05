@@ -54,7 +54,7 @@ Penalties include:
 
 ## 📊 Dataset
 
-* Synthetic arithmetic dataset
+* [Jiayi-Pan/Countdown-Tasks-3to4 dataset, which contains samples with 3 to 4 numbers and solutions.](https://huggingface.co/datasets/Jiayi-Pan/Countdown-Tasks-3to4-Unique)
 * Format:
 
   ```json
